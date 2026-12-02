@@ -1,0 +1,126 @@
+:root {
+    --cor-links: rgb(149, 149, 149);
+    --links-hover: rgb(255, 255, 255);
+    --titulos-menu: rgb(53, 53, 53);
+    --cor-borda-header: rgb(152, 152, 152);
+    --prioridade-alta-link: rgb(250, 82, 82);
+    --prioridade-alta-fundo: rgba(241, 67, 67, 0.16);
+    --prioridade-media-link: rgb(255, 193, 7);
+    --prioridade-media-fundo: rgba(255, 193, 7, 0.12);
+    --prioridade-baixa-link: rgb(52, 152, 219);
+    --prioridade-baixa-fundo: rgba(52, 152, 219, 0.12);
+    --cor: #262626;
+}
+
+header {
+    width: 260px;
+    min-width: 260px;
+    height: 100vh;
+    position: sticky;
+    top: 0;
+    flex-shrink: 0;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 20px;
+    padding-left: 30px;
+    gap: 30px;
+    border-right: 2px solid var(--cor-borda-header);
+}
+
+header .Logo {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+header .Logo img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+    display: block;
+}
+
+header .Logo p {
+    color: var(--titulos-menu);
+    font-weight: 700;
+    margin: 0;
+    line-height: 30px;
+}
+
+header nav ul {
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+}
+
+header li {
+    width: 100%;
+    height: 35px;
+    padding: 10px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+
+header li:hover {
+    background-color: var(--links-hover);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.13);
+}
+
+header li a {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    align-items: center;
+    color: var(--cor-links);
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+header section {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 20px;
+}
+
+header section .titulo {
+    width: 100%;
+    text-align: left;
+    color: var(--titulos-menu);
+}
+
+header #icon {
+    width: 25px;
+}
+
+header #Altas a {
+    color: var(--prioridade-alta-link);
+}
+
+header #Altas:hover {
+    background-color: var(--prioridade-alta-fundo);
+}
+
+header #Moderadas a {
+    color: var(--prioridade-media-link);
+}
+
+header #Moderadas:hover {
+    background-color: var(--prioridade-media-fundo);
+}
+
+header #Baixas a {
+    color: var(--prioridade-baixa-link);
+}
+
+header #Baixas:hover {
+    background-color: var(--prioridade-baixa-fundo);
+}

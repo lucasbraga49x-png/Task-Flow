@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="FrontEnd/js/links.js"></script>
+    <title>Fluxo de Tarefas</title>
+</head>
+
+<body>
+    <header>
+    </header>
+    <main>
+        <section id="sessaoControle">
+            <div class="input">
+                <img src="FrontEnd/assets/lupaIcon.png" alt="icon">
+                <input type="text" placeholder="Search Task">
+            </div>
+            <button>New Task</button>
+        </section>
+        <div class="cabecalho">
+            <div class="titulo">
+                <h1>Veja suas tarefas! Nome Usuário</h1>
+            </div>
+        </div>
+        <section id="StatusSessao">
+            <ul>
+                <li class="cardStatus">
+                    <div class="titulo">
+                        <h2>Minhas tarefas <img src="FrontEnd/assets/Tarefas.png" alt="icon"></h2>
+                    </div>
+                    <div class="quantidade">
+                        <p>0</p>
+                    </div>
+                </li>
+                <li class="cardStatus">
+                    <div class="titulo">
+                        <h2>Tarefas concluidas <img src="FrontEnd/assets/TarefasConcluidas.png" alt="icon"></h2>
+                    </div>
+                    <div class="quantidade">
+                        <p>0</p>
+                    </div>
+                </li>
+                <li class="cardStatus">
+                    <div class="titulo">
+                        <h2>Tarefas em andamento <img src="FrontEnd/assets/TarefasAndamento.png" alt="icon"></h2>
+                    </div>
+                    <div class="quantidade">
+                        <p>0</p>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <section id="TarefasSessao">
+            <div class="botoes">
+                <button>Todos</button>
+                <button>Concluidas</button>
+                <button>Em andamento</button>
+
+                <label for="">Nivel de prioridade</label>
+                <select name="" id="">
+                    <option value="todas">Todas</option>
+                    <option value="baixa">Baixa</option>
+                    <option value="moderada">Moderada</option>
+                    <option value="alta">Alta</option>
+                </select>
+            </div>
+
+            <section id="CardsTarefas">
+                <div class="card">
+                    <div class="status">
+                        <span>Prioridade</span>
+                        <span>Status</span>
+                    </div>
+                    <div class="informacao">
+                        <h3>Nome da tarefa</h3>
+                        <p>Descricao da tarefa, aqui olah sobre o que é a tarefa</p>
+                    </div>
+                    <div class="progresso">
+                        <progress id="progresso" value="0" max="100"></progress>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="status">
+                        <span>Prioridade</span>
+                        <span>Status</span>
+                    </div>
+                    <div class="informacao">
+                        <h3>Nome da tarefa</h3>
+                        <p>Descricao da tarefa, aqui olah sobre o que é a tarefa</p>
+                    </div>
+                    <div class="progresso">
+                        <progress id="progresso" value="0" max="100"></progress>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="status">
+                        <span>Prioridade</span>
+                        <span>Status</span>
+                    </div>
+                    <div class="informacao">
+                        <h3>Nome da tarefa</h3>
+                        <p>Descricao da tarefa, aqui olah sobre o que é a tarefa</p>
+                    </div>
+                    <div class="progresso">
+                        <progress id="progresso" value="0" max="100"></progress>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="status">
+                        <span>Prioridade</span>
+                        <span>Status</span>
+                    </div>
+                    <div class="informacao">
+                        <h3>Nome da tarefa</h3>
+                        <p>Descricao da tarefa, aqui olah sobre o que é a tarefa</p>
+                    </div>
+                    <div class="progresso">
+                        <progress id="progresso" value="0" max="100"></progress>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+    </main>
+</body>
+
+</html>

@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Sora:wght@100..800&display=swap');
+
+:root {
+    --titulos: rgb(53, 53, 53);
+    --paragrafo: rgb(73, 73, 73);
+    --cor-borda-header: rgb(152, 152, 152);
+    --prioridade-alta: rgb(250, 82, 82);
+    --prioridade-alta-fundo: rgba(241, 67, 67, 0.16);
+    --prioridade-media: rgb(255, 193, 7);
+    --prioridade-media-fundo: rgba(255, 193, 7, 0.12);
+    --prioridade-baixa: rgb(52, 152, 219);
+    --prioridade-baixa-fundo: rgba(52, 152, 219, 0.12);
+    --fundo-botao: #3498db;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'PlusJakartaSans', monospace;
+}
+
+body {
+    background-color: #f7f5fe;
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+}
+
+main .cabecalho {
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+    gap: 10px;
+}
+
+main .titulo {
+    width: 100%;
+}
+
+main .cabecalho .titulo h1 {
+    color: var(--titulos);
+    font-size: 27px;
+}
+
+main #StatusSessao {
+    width: 100%;
+    min-height: 100px;
+    padding: 25px;
+}
+
+main #StatusSessao ul {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    list-style: none;
+}
+
+main #TarefasSessao {
+    width: 90%;
+    min-height: 100px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+main #TarefasSessao .botoes {
+    width: 100%;
+    min-height: 30px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 30px;
+}
+
+main #TarefasSessao .botoes button {
+    width: 100%;
+    max-width: 200px;
+    min-width: 150px;
+    height: 40px;
+    border: none;
+    border-radius: 10px;
+    background-color: var(--fundo-botao);
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+main #TarefasSessao .botoes select {
+    flex: 1;
+    height: 40px;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+main #TarefasSessao .botoes label {
+    color: var(--titulos);
+    font-weight: bold;
+}
+
+main #CardsTarefas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    width: 100%;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px;
+}
+
